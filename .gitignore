@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Audio recordings and datasets
+dataset/
+*.wav
+*.mp3
+*.flac
+*.csv
+
+# Trained models
+*.pkl
+*.joblib
+
+# Private information
+.env
+.env.*
+KAYIT_LISTESI.md
+training_summary.txt
+*.docx
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
